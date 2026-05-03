@@ -1,0 +1,13 @@
+{
+  "name": "projeto-pdf",
+  "version": "1.0.0",
+  "description": "Converter PDF RGB para CMYK usando Ghostscript",
+  "main": "src/converter.js",
+  "scripts": {
+    "start": "node src/converter.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
